@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kyoto Student Hub
 
-## Getting Started
+京都留学生的择校与生活指南。
 
-First, run the development server:
+**网站 / Website / ウェブサイト：** [kyotostudenthub.com](https://kyotostudenthub.com)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 简体中文
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Kyoto Student Hub 面向计划到京都留学、以及已经在京都生活的留学生，帮助大家了解学校、来日手续和日常生活信息。
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 计划提供
 
-## Learn More
+- **择校**：根据学历、日语水平、专业方向、预算和入学时间筛选京都地区学校。
+- **来日手续**：了解在留、住址登记、医疗保险、年金等事项的办理步骤。
+- **生活指南**：查询通信、银行、交通和日常生活信息。
+- **租房指南**：了解京都租房信息并估算入住初期费用。
 
-To learn more about Next.js, take a look at the following resources:
+招生、手续和房源信息可能发生变化。使用时请核对官方来源和最新信息；演示数据会明确标注。
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 当前状态
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+网站目前提供响应式品牌首页。以上功能正在规划和开发中。
 
-## Deploy on Vercel
+### 技术栈
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Next.js · React · TypeScript · Tailwind CSS · Vercel
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 日本語
+
+Kyoto Student Hub は、京都への留学を予定している方と、京都で生活している留学生のための学校選び・生活情報サイトです。学校、来日後の手続き、日常生活に関する情報をまとめて提供することを目指しています。
+
+### 提供予定の情報・機能
+
+- **学校選び**：学歴、日本語能力、専攻、予算、入学時期などの条件から京都の学校を検索します。
+- **来日後の手続き**：在留、住所登録、医療保険、年金などの手順を案内します。
+- **生活ガイド**：通信、銀行、交通、日常生活に役立つ情報をまとめます。
+- **住まい探し**：京都の住まいに関する情報を紹介し、入居時の初期費用を試算します。
+
+入試、行政手続き、物件の情報は変更される場合があります。利用前に公式情報と最新情報をご確認ください。サンプルデータは明記します。
+
+### 現在の状況
+
+現在はレスポンシブ対応のブランドトップページを公開しています。上記の機能は企画・開発中です。
+
+### 技術スタック
+
+Next.js · React · TypeScript · Tailwind CSS · Vercel
+
+---
+
+## English
+
+Kyoto Student Hub is a school and lifestyle guide for students planning to study in Kyoto and international students already living there. The project aims to bring together practical information about schools, arrival procedures, and everyday life.
+
+### Planned features
+
+- **School search**: Explore schools in Kyoto based on education, Japanese proficiency, field of study, budget, and intended enrollment date.
+- **Arrival procedures**: Find guidance on residence status, address registration, health insurance, and pension procedures.
+- **Life guide**: Browse practical information about mobile service, banking, transportation, and daily life.
+- **Housing guide**: Explore housing information in Kyoto and estimate upfront move-in costs.
+
+Admissions, administrative procedures, and housing information may change. Please check official sources for the latest details. Sample data will be clearly labeled.
+
+### Current status
+
+The site currently has a responsive branded landing page. The features above are planned and under development.
+
+### Tech stack
+
+Next.js · React · TypeScript · Tailwind CSS · Vercel
